@@ -2,7 +2,7 @@ name: Tests
 
 on:
   push:
-    branches: [main, develop]
+    branches: [ci/pr574-validation-20261204]
   pull_request:
     branches: [main, develop]
 
